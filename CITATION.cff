@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "What's the King on Your Postbox? Royal Cyphers on the Post Boxes of the United Kingdom in OpenStreetMap"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23729633"
+url: "https://maps.tristanhotham.com/postbox-kings/"
+repository-code: "https://github.com/Tristan-Hotham/postbox-kings"
+license: CC-BY-4.0
+keywords:
+  - "post boxes"
+  - "pillar boxes"
+  - "royal cypher"
+  - "street furniture"
+  - "OpenStreetMap"
+  - "volunteered geographic information"
+  - "Royal Mail"
+  - "Pillar Box War"
+  - "urban history"
+  - "United Kingdom"
